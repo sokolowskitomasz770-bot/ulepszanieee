@@ -1,0 +1,35 @@
+# TimeCode-Ulepsz
+# Ceny sa generowane przy pierwszym uruchomieniu (sekcja "prices") i edytujesz je w grze: /aulepsz
+# Cena = koszt ulepszenia JEDNEJ czesci z gwiazdki N na N+1.
+#   set   = czesci setu (helm, kirys, spodnie, buty, siekiera, elytra, lopata)
+#   sword = miecz (domyslnie drozszy niz set)
+
+generator:
+  base-price: 10000      # cena czesci setu na poziomie 10 (uzywane tylko do wygenerowania domyslnych cen)
+  growth: 1.35           # mnoznik ceny na kazdy kolejny poziom
+  sword-multiplier: 2.5  # ile razy miecz jest drozszy niz czesc setu
+
+gui:
+  player-title: "&8Ulepszanie setów"
+  admin-title: "&8Admin &7- &8ceny ulepszeń"
+  sounds:
+    click: UI_BUTTON_CLICK
+    success: ENTITY_PLAYER_LEVELUP
+    fail: ENTITY_VILLAGER_NO
+
+messages:
+  prefix: "&8[&#FFD24A&lUlepsz&8] "
+  no-permission: "&cNie masz uprawnień do tej komendy!"
+  only-player: "&cTa komenda jest dostępna tylko dla graczy!"
+  reloaded: "&aPrzeładowano config i ceny."
+  no-economy: "&cBrak ekonomii (Vault + plugin ekonomii). Zgłoś to administratorowi."
+  max-level: "&cTen set jest już na maksymalnym poziomie."
+  no-pieces: "&cNie masz w ekwipunku części tego typu na poziomie &6★{star}&c."
+  not-enough: "&cNie stać Cię! Potrzebujesz &f{price}&c, masz &f{balance}&c."
+  upgraded: "&aUlepszono &f{count} &aszt. z &6★{from} &ado &6★{to} &7(koszt: &f{price}&7)."
+  prompt: "&7Wpisz na czacie nową cenę (&f{kind}&7, &6★{star}&7) lub &fanuluj&7. Możesz użyć k/m, np. &f25k"
+  prompt-cancel: "&7Anulowano zmianę ceny."
+  prompt-invalid: "&cNieprawidłowa liczba. Spróbuj jeszcze raz w GUI."
+  price-set: "&aUstawiono cenę &f{kind} &a(&6★{star}&a) na &f{price}&a."
+  kind-set: "ulepszenia części setu"
+  kind-sword: "ulepszenia miecza"

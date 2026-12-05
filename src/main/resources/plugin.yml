@@ -1,0 +1,24 @@
+name: TimeCode-Ulepsz
+main: pl.timecode.ulepsz.UlepszPlugin
+version: 1.0.0
+api-version: "1.21"
+author: TimeCode
+description: Ulepszanie setow Minestar (dodatek do TimeCode-MinestarSety)
+depend: [TimeCode-MinestarSety]
+softdepend: [Vault]
+
+commands:
+  ulepsz:
+    description: Menu ulepszania setow
+    usage: /ulepsz
+  aulepsz:
+    description: Admin - edycja cen ulepszen
+    usage: /aulepsz [reload]
+
+permissions:
+  ulepsz.use:
+    description: Pozwala uzywac /ulepsz
+    default: true
+  ulepsz.admin:
+    description: Pozwala uzywac /aulepsz
+    default: op
